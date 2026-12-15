@@ -1,0 +1,9 @@
+curl ^"https://eeumcube.daum.net/ai/moai/stream?profile=AURORA_CHAT^" ^
+  -H ^"accept: text/event-stream^" ^
+  -H ^"content-type: application/json^" ^
+  -b ^"webid=EXAMPLE_WEBID; ENAI=EXAMPLE_VALUE; PROF=EXAMPLE_VALUE^" ^
+  -H ^"origin: https://eeumcube.daum.net^" ^
+  -H ^"referer: https://eeumcube.daum.net/moai?w=ai^&tid=00000000000000000000000000000000^" ^
+  -H ^"x-ai-expected-user: EXAMPLE^" ^
+  -H ^"x-requested-with: XMLHttpRequest^" ^
+  --data-raw ^"^{^\^"q^\^":^\^"hello^\^",^\^"turn^\^":0,^\^"delivery^\^":^\^"delta^\^",^\^"keep_running^\^":true,^\^"thread_id^\^":^\^"00000000000000000000000000000000^\^",^\^"client_message_id^\^":^\^"00000000-0000-0000-0000-000000000000^\^"^}^"

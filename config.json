@@ -1,0 +1,6 @@
+{
+  "cookie": "webid=EXAMPLE_WEBID; ENAI=EXAMPLE_VALUE; PROF=EXAMPLE_VALUE",
+  "thread_id": "00000000000000000000000000000000",
+  "turn": 1,
+  "expected_user": "EXAMPLE"
+}
